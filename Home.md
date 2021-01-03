@@ -23,3 +23,5 @@ Vaccine passport is designed to be a fully collaborative open-source solution to
   - based on user experience (behavior-driven-development)
 - Code is temporary, the intent is enduring
 - Each project component should do one thing and do it well
+  - If something is reused, consider making it a package
+  - Publish all packages as BSD-3 to encourage collaboration
